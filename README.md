@@ -2,7 +2,7 @@
 
 Estudio estadístico y modelado predictivo en **R** sobre la concentración de algas dañinas en ríos europeos a partir de parámetros físico-químicos del agua y características hidrográficas.
 
-📄 **[Leer el informe completo (PDF)](docs/informe_proliferacion_algas.pdf)**
+📄 **[Leer el informe completo (PDF)](Docs/informe_proliferacion_algas.pdf)**
 
 ---
 
